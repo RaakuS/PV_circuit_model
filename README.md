@@ -46,4 +46,6 @@ Precompiled wheels are not yet provided for all platforms; building from source 
 # Validation / Benchmarking
 
 Since v0.2.0, **PV Circuit Model** calculation outputs are compared to LTspice Version (x64): 24.0.12 as part of the test plan.  See test/a05-a10 cases.  All I-V curves points agree to within 0.01% (1e-4) and the Pmax agree to within 0.001% (1e-5).
+noted.
+
 
